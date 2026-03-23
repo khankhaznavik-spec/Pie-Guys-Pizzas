@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pie Guy's Pizzas - Delicious Pizzas Delivered</title>
+  <!-- link icon -->
+  <link rel="shortcut icon" href="./logo.jpeg" type="image/x-icon">
+
+  <!-- link CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- link bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- link font-awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <div class="container-fluid p-0">
+    <div class="panel">
+      <marquee behavior="" direction=""><span> Welcome to PieGuys Pizzas! Great Pizzas, Good Times,Guaranteed!</span>
+      </marquee>
+    </div>
+
+    <nav class="navbar navbar-expand-lg ">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="./logo.jpeg" alt=""></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 display-hidden">
+
+          </ul>
+          <form class="d-flex" role="search">
+
+            <button type="button" class="btn btn-primary"><i class="fa-solid fa-location-dot"></i><span>Change Brand
+                Location</span></button>
+
+            <button type="button" class="btn btn-primary"><i class="fa-solid fa-phone"></i><span>021 111 743
+                489</span></button>
+
+            <div class="Sign-in-btn-div"><button class="Sign-in-btn"><span>Sign in / Registor <i
+                    class="fa-solid fa-user"></i></span></button>
+            </div>
+            <!-- shopping-cart -->
+            <div class="cart-shopping-cart">
+              <i class="fa-solid fa-cart-shopping cart-shopping"></i>
+            </div>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+     <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <img src="./crousalimages/-wings-copy.webp" class="d-block w-100" alt="...">
+        </div>
+
+        <div class="carousel-item">
+          <img src="./crousalimages/birthday.webp" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./crousalimages/new-arrivals-web-.webp" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./crousalimages/the perfect pairing.webp" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./crousalimages/Thin-Crust-.webp" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./crousalimages/Wolrd-Cup-Deals.webp" class="d-block w-100" alt="...">
+        </div>
+
+      </div>
+    </div> 
+
+
+
+
+<div class="dots" id="dots"></div>
+
+
+
+    <!-- nav-crousal -->
+    <div class="sticky-top">
+      <div class="wrap">
+        <div class="arror-div"><button onclick="move(200)" class="arror-btn"><i
+              class="fa-solid fa-angle-left"></i></button></div>
+
+        <div class="viewport">
+
+          <div class="navbar-crousal" id="nav">
+            <div class="item"><img src="./nav-crousal-img/ramazan.jpeg" alt="">
+              <p><a href="">Ramadan Specials</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/dil-pizza.webp" alt="">
+              <p><a href="">Valentine Deals</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/birthday-icon-copy.jpeg" alt="">
+              <p><a href="#birthday">Birthday Bash</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/cricket-icon-jpg.webp" alt="">
+              <p><a href="#cricket">World Cup Deals</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/1759914591-pocketsaver.png" alt="">
+              <p><a href="#pocketsaver">Pocketsaver</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/-Artboard.png" alt="">
+              <p><a href="#newarrivels">New Arrivals</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/thin-crust-icon-2-copy.jpeg" alt="">
+              <p><a href="#crispy-crust">Crispy Crust</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/pgpbox.webp" alt="">
+              <p><a href="#PGPbox">PGP BOXES</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/-party-bundles.webp" alt="">
+              <p><a href="#partybundals">Party Bundles</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/PAIR-OF-PIES-ICON.webp" alt="">
+              <p><a href="#PairofPies">Pair of Pies</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/COMBOS.webp" alt="">
+              <p><a href="#Combos">Combos</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/panpizza.png" alt="">
+              <p><a href="#PanPizza">Pan Pizza</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/newnorkpizza.png" alt="">
+              <p><a href="#">New York Pizza</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/pasta.png" alt="">
+              <p><a href="#">Pasta</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/sides.png" alt="">
+              <p><a href="#">Sides</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/dessert.png" alt="">
+              <p><a href="#">Desserts</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/summer.png" alt="">
+              <p><a href="#">Summer Sips</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/dips.webp" alt="">
+              <p><a href="#">Dips</a></p>
+            </div>
+
+            <div class="item"><img src="./nav-crousal-img/beverage.webp" alt="">
+              <p><a href="#">Beverages</a></p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="arror-div"><button onclick="move(-200)" class="arror-btn"><i
+              class="fa-solid fa-angle-right"></i></button></div>
+      </div>
+    </div>
+    <!-- nav-crousal-end -->
+
+
+    <!-- 3rd-top-content -->
+    <div class="top-content-3">
+
+      <div class="search-box">
+        <input type="text" id="search" placeholder="" >
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+      <div class="top-content-3-text">
+        <div class="fireicon">
+          <i class="fa-solid fa-fire-flame-curved"></i>
+          <h4>Popular Items</h4>
+        </div>
+        <p>Most ordered right now</p>
+      </div>
+
+      <!-- topcard section -->
+      <div class="topcards">
+
+        <div class="pizza-card">
+          <div class="card-texture"></div>
+
+          <div class="card-body">
+            <span class="offer-tag"> LARGE PIZZA</span>
+            <br><br>
+            <img src="./topcardimages/-Pair20Pie.webp" alt="Pizza" class="pizza-main-img">
+
+            <h5>Pair of Pies</h5>
+
+
+            <div class="price-section">
+              <div class="price">Rs. 2699</div>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pizza-card">
+          <div class="card-texture"></div>
+
+          <div class="card-body">
+            <span class="offer-tag">2 LARGE PIZZAS</span>
+            <br><br>
+            <img src="./topcardimages/THE20PAIRING.webp" alt="Pizza" class="pizza-main-img">
+
+            <h5>
+              The Perfect Pairing</h5>
+
+
+            <div class="price-section">
+              <div class="price">Rs. 1599</div>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="pizza-card">
+          <div class="card-texture"></div>
+
+          <div class="card-body">
+            <span class="offer-tag">3 LARGE PIZZAS</span>
+            <br><br>
+            <img src="./topcardimages/-Groove20(Large)_.webp" alt="Pizza" class="pizza-main-img">
+
+            <h5>Groove Crew (Large)</h5>
+
+
+            <div class="price-section">
+              <div class="price">Rs. 3899</div>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- perfect-pairing-img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/-CATEGORY-BANNER-copy-jpg.webp" alt="">
+      </div>
+
+      <!-- perfect-pairing card -->
+      <div id="perfectpairing">
+        <div class="perfect-pairing-pizza-card">
+          <div class="card-texture"></div>
+
+          <div class="card-body">
+
+            <img src="./topcardimages/THE20PAIRING.webp" alt="Pizza" class="pizza-main-img">
+
+            <h5>The Perfect Pairing</h5>
+            <p>1 Medium Pie Double Trouble Pizza + 1 lava cake + 2 345ml drinks</p>
+
+            <div class="price-section">
+              <div class="price">Rs. 1599</div>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- birthday img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/-birthday-bash-category-banner-copy.webp" alt="">
+      </div>
+
+      <!-- birthday card -->
+      <div id="birthday">
+        <div class="birthday-pizza-card">
+          <div class="card-texture"></div>
+
+          <div class="card-body">
+
+            <img src="./content3images/-birthdaycard.webp" alt="Pizza" class="pizza-main-img">
+
+            <h5>Birthday Bash - Large Deal</h5>
+            <p>1 Large Pizza</p>
+
+            <div class="price-section">
+              <div class="price">Rs. 1249</div>
+              <button class="order-btn">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cricket img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/World-Cup.webp" alt="">
+      </div>
+
+      <!-- cricket cards -->
+      <div id="cricket">
+        <div class="cricket-parent">
+
+          <div class="cricket-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/matchcard1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>Match Day Feast</h5>
+              <p>1 Large Pizza + 5 Pcs Chicken Strips with Honey Mustard Dip + 1 Ltr Drink</p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1749</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="cricket-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/matchcard2.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>Double Strike Deal</h5>
+              <p>Buy 1 Large Get 1 Medium FREE</p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1949</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="cricket-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/matchcard3.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>Power Play Snack</h5>
+              <p>1 Medium Pizza + 6 Pcs Jalapeno Poppers with Sriracha Mayo Dip
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1149</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <!-- cricket-pizza-card end -->
+
+      <!-- pocket save img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/pocket-saver-category-banner-copy--1-.jpeg" alt="">
+      </div>
+
+      <!-- pocket saver cards -->
+      <div id="pocketsaver">
+        <div class="pocket-parent">
+
+          <div class="pocket-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/-Pocket-card1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pocket Saver Small Deal</h5>
+              <p>1 Small Pizza
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 399</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="pocket-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Pocket-card2.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pocket Saver Medium Deal</h5>
+              <p>1 Medium Pizza
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 899</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <!-- pocket-pizza-card end -->
+
+      <!-- new-arrivals img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/new-arrivals-category-banner-copy--2-.webp" alt="">
+      </div>
+
+      <!-- new-arrivals cards -->
+      <div id="newarrivels">
+        <div class="new-arrivals-parent">
+
+          <div class="new-arrivals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/newarrivelcard1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Lemon Iced Tea</h5>
+              <p>Freshly brewed tea with a splash of lemon, perfectly balanced with a hint of...
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 399</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="new-arrivals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/newarrivelcard2.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Mint Drip.</h5>
+              <p>A chilled mix of cool mint and a touch of citrus for a refreshing and balanced...
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 399</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="new-arrivals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/newarrivelcard3.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Peach Iced Tea</h5>
+              <p>Brewed tea infused with the sweet flavor of ripe peaches. Light, smooth...
+
+              <div class="price-section">
+                <div class="price">Rs. 399</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="new-arrivals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/newarrivalcard4.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+
+                Fresh Lime..</h5>
+              <p>Bright and refreshing, Fresh Lime combines crisp citrus flavor with an ice-cold finis...
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 199</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="new-arrivals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/newarrivelcard5.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>Korean Wings
+              </h5>
+              <p>6 Pieces Of Classic Oven-Baked Chicken Wings Tossed In A Bold Korean Wings...
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 599</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="new-arrivals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/newarrivelcard6.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Chicken Lasagna
+              </h5>
+              <p>Chicken lasagna with layers of rich meat sauce, creamy bechamel, and melted...
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 699</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <!-- new-arrivals cards end -->
+
+      <!--crispy-crust img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/crispy-crust banner.png" alt="">
+      </div>
+
+
+      <!-- crispy crust cards -->
+      <div id="crispy-crust">
+        <div class="crispy-crust-parent">
+
+          <div class="crispy-crust-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/crispy crustcard1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Margherita Thin <br> Crust</h5>
+              <p>12-inch extra-thin, crispy crust topped with signature marinara sauce, rich...
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="crispy-crust-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/crispy crust card2.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Supreme Overload Thin Crust
+              </h5>
+              <p>12-inch extra-thin, crispy crust layered with signature marinara and mozzarella...
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <!-- crispy crust-pizza-card end -->
+
+
+      <!--PGPBox img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/pgpbox banner.png" alt="">
+      </div>
+
+      <!-- PGPbox-pizza-card -->
+      <div id="PGPbox">
+        <div class="PGPbox-parent">
+
+          <div class="PGPbox-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/pgp card1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                PGP Box'd</h5>
+              <p>Small Pizza + 1 Side (2 pcs garlic bread, 1 lava cake, 4 pcs wings) + 1 Dip
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 749</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="PGPbox-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/pgp card2.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                PGP Box'd 2.0
+
+              </h5>
+              <p>Small Pizza + 1 Side (2 pcs garlic bread, 1 lava cake, 4 pcs wings) + 1 Dip + 345ml...
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 849</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- PGPbox-pizza-card end -->
+
+      <!-- partybundels img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/party-bundles.webp" alt="">
+      </div>
+
+      <!-- partybundels-pizza-card -->
+      <div id="partybundals">
+        <div class="partybundals-parent">
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Groovecard1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Groove Crew <br> (Medium)</h5>
+              <p>3 Medium Pizza
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 2899</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Groovecard2_11zon.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Groove Crew <br>(Large)
+              </h5>
+              <p>3 Large Pizzas
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 3899</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/groovecard3.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Frenzy Four
+              </h5>
+              <p>
+                4 Large Pizzas
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 4999</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- PairofPies img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/PAIR-OF-PIES.png" alt="">
+      </div>
+
+      <!-- PairofPies -->
+      <div id="PairofPies">
+        <div class="partybundals-parent">
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/PairPiescard1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pair of Pies
+                (Medium)
+              </h5>
+              <p>2 Medium Pizza
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 2099</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/PairPiescard2.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pair of Pies (Large)
+
+              </h5>
+              <p>2 Large Pizzas
+
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 2699</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/PairPiescard3.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pair of Pies (XL)
+
+              </h5>
+              <p>
+                2 XL Pizzas
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 3999</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!--Combos img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/combosbanner.webp" alt="">
+      </div>
+
+      <div id="Combos">
+        <div class="partybundals-parent">
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/comboscard1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pair of Pies
+                (Medium)
+              </h5>
+              <p>2 Medium Pizza
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 2099</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/comboscard2.png" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pair of Pies (Large)
+
+              </h5>
+              <p>2 Large Pizzas
+
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 2699</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/comboscard3.png" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pair of Pies (XL)
+
+              </h5>
+              <p>
+                2 XL Pizzas
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 3999</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!--panpizza img -->
+      <div class="perfect-pairing-img">
+        <img src="./content3images/Panpizzasbanner.webp" alt="">
+      </div>
+
+      <div id="PanPizza">
+        <div class="PanPizza-parent">
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard1.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Supreme Overload Pan
+
+              </h5>
+              <p>A Supreme Feast Stacked With Chicken Tikka, Fajita & Grilled Chicken, Veggies; Onions, Green Bell
+                Peppers, And Black Olives, & Tangy Marinara On a Buttery Deep Pan Crust.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard2.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Blazin' Buffalo Pan
+
+
+              </h5>
+              <p>
+
+                Tender Marinated Chicken Coated With a Spicy Buffalo Sauce, And Melted Mozzarella On Our Deep Pan Crust.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard3.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Fajita Fusion Pan
+
+              </h5>
+              <p>
+                Marinated Cajun Chicken, Peppers, And Onions Atop Our Hearty Deep Pan Crust With Tangy Marinara And
+                Melted Cheese. </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard4.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Royal Tikka Pan
+              </h5>
+              <p>Juicy Flavourful Chicken Tikka Chunks On a Deep Pan Crust With Marinara And Mozzarella - PieGuys' Twist
+                On a Local Favorite.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard5.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Flaming Fury Pan
+
+
+              </h5>
+              <p>A Deep Pan Pizza With An Extra Kick, Layered With Fiery Spicy Toppings, Moroccan Chicken, Our Classic
+                Marinara, And Melted Mozzarella.
+
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard6.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+
+                Sausage Delight Pan..
+
+              </h5>
+              <p>
+                A Classic Deep-Crust Pizza Adorned With a Combination Of Fresh Mushrooms And Savory Sausages, Rich
+                Marinara, And a Generous Cheese Topping.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard7.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Cheese Overload Pan
+
+              </h5>
+              <p>A Thick, Buttery Crust With Classic Marinara Sauce & An Extra Indulgent Layer Of Stretchy Mozzarella
+                Cheese
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard8.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Classic Veggie Pan
+
+
+              </h5>
+              <p>Fresh From The Garden - Wholesome Veggies; Tomatoes, Onions, Green Bell Peppers, Black Olives, And
+                Mushrooms On a Deep Pan Crust With Tangy Marinara Sauce.
+
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard9.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Spicy Veggie Pan
+
+
+              </h5>
+              <p>
+                Colorful Veggies And Bold Spices Atop Our Signature Thick Crust And Marinara Sauce, Sealed With a Layer
+                Of Melted Mozzarella. Some Like It Hot!
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard10.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Mushroom Pan
+
+              </h5>
+              <p>Wild Mushroom Slices On Our Classic Deep Pan Crust With House Marinara Sauce & Rich Melted Mozzarella.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard11.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Pepperoni Pan
+
+
+              </h5>
+              <p>Crispy Pepperoni Slices On a Deep Pan Crust With Classic Mozzarella Cheese & PieGuys' Signature
+                Marinara Sauce.
+
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 499</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard12.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Hot Honey Pepperoni Pan
+
+
+              </h5>
+              <p>
+                Delicious Pepperonis With Gooey Cheese, Zesty Pizza Sauce Drizzled With a Luscious Hot Honey Sauce.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1299</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard13.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Philly Cheesesteak Pan
+
+              </h5>
+              <p>Tender Shredded Roast Beef, Caramelized Onions, Green Bell Peppers, And a Rich Baked Cheese Sauce For a
+                Hearty, Flavorful Bite.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1299</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard14.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Beef & Mushroom Supreme Pan
+
+
+              </h5>
+              <p>Robust Flavors Of Tangy Pizza Sauce And Gooey Cheese Topped With Juicy Beef Meatballs, Fresh Mushrooms,
+                And Zesty Onions.
+
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1299</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard15.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Beef Bianca Pan
+
+
+              </h5>
+              <p>
+                Succulent Roasted Beef Slices With Fresh Mushrooms, Finely Sliced Garlic, Basil Leaves, And Red
+                Jalapenos On a Rich White Sauce Base For a Savory, Aromatic Experience.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1299</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard16.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+                Meatball Madness Pan
+              </h5>
+              <p>Savory Meatballs, Sweet Caramelized Onions, Spicy Red Jalapenos, And Tangy Olives For a Bold And
+                Flavorful Experience.
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1299</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard17.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+
+
+                Pie Double Trouble (Pan Pizza)
+              </h5>
+              <p>
+                Dive Into Flavor Fusion With Pie's Double Trouble! Double The Delight, Double The Fun - It's Like Having
+                Two Pizzas In One! Can't Decide...
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1199</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="partybundals-pizza-card">
+            <div class="card-texture"></div>
+
+            <div class="card-body">
+
+              <img src="./content3images/Panpizzascard18.webp" alt="Pizza" class="pizza-main-img">
+
+              <h5>
+
+                DIY Pie's Pan Pizza
+
+
+              </h5>
+              <p>Unleash Your Inner Chef With Our Custom Pizza Creator! Dive Into a World Of Flavor And Fun As You
+                Design Your Dream Pie...
+
+              </p>
+
+              <div class="price-section">
+                <div class="price">Rs. 1199</div>
+                <button class="order-btn">Order Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+
+  </div>
+
+  <a href="#">
+    <button class="search-btn"><i class="fa-solid fa-arrow-up"></i></button></a>
+<footer>
+
+    <!-- App Store Badges -->
+    <div class="badges">
+      <a href="#" class="badge">
+        <!-- Google Play Icon -->
+        <svg class="badge-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gp1" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#00c6fb"/>
+              <stop offset="100%" style="stop-color:#005bea"/>
+            </linearGradient>
+            <linearGradient id="gp2" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#00d2ff"/>
+              <stop offset="100%" style="stop-color:#3a7bd5"/>
+            </linearGradient>
+          </defs>
+          <path d="M3 20.5v-17c0-.83 1-.83 1.5-.5l15 8.5-15 8.5c-.5.33-1.5.33-1.5-.5z" fill="url(#gp1)"/>
+          <path d="M3 3.5l8.5 8.5L3 20.5V3.5z" fill="#00d2ff"/>
+          <path d="M11.5 12L3 20.5l9-5 2-1.5-2.5-2z" fill="#ffbc00"/>
+          <path d="M11.5 12L3 3.5l9 5 2 1.5-2.5 2z" fill="#00e676"/>
+        </svg>
+        <div class="badge-text">
+          <span>GET IT ON</span>
+          <span>Google Play</span>
+        </div>
+      </a>
+
+      <a href="#" class="badge">
+        <!-- Apple Icon -->
+        <svg class="badge-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" fill="#fff"/>
+        </svg>
+        <div class="badge-text">
+          <span>Download on the</span>
+          <span>App Store</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="socials">
+      <!-- Facebook -->
+      <a href="#">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+        </svg>
+      </a>
+      <!-- Instagram -->
+      <a href="#">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Powered by + Links -->
+    <div class="footer-links">
+      <span class="powered">Powered by <strong>Indolj</strong></span>
+      <span>|</span>
+      <a href="#">Privacy Policy</a>
+      <span>|</span>
+      <a href="#">Faqs</a>
+    </div>
+
+  </footer>
+
+
+
+
+
+
+
+
+
+
+  <!-- searchinput -->
+  <script>
+    const words = [
+      "Search for double strik deals...",
+      "Search for valentine deals...",
+      "Search for birthday bash...",
+      "Search for world cup deals...",
+      "Search for new arrivals...",
+      "Search for thun & crispy crust...",
+      "Search for PGP boxes...",
+      "Search for party bundles...",
+      "Search for pair of pies...",
+      "Search for combos...",
+      "Search for pan pizza...",
+      "Search for New York pizza...",
+      "Search for pasta...",
+      "Search for sides...",
+      "Search for desserts...",
+      "Search for summer sips...",
+      "Search for dips...",
+      "Search for beverages..."
+
+    ];
+
+    let i = 0;      // word index
+    let j = 0;      // letter index
+    let current = "";
+    let isDeleting = false;
+
+    function typeEffect() {
+      const input = document.getElementById("search");
+
+      if (i >= words.length) i = 0;
+
+      if (!isDeleting) {
+        current = words[i].substring(0, j++);
+      } else {
+        current = words[i].substring(0, j--);
+      }
+
+      input.setAttribute("placeholder", current);
+
+      if (!isDeleting && j === words[i].length + 1) {
+        isDeleting = true;
+        setTimeout(typeEffect, 1200); // pause before delete
+        return;
+      }
+
+      if (isDeleting && j === 0) {
+        isDeleting = false;
+        i++;
+      }
+
+      setTimeout(typeEffect, isDeleting ? 90 : 90);
+    }
+
+    typeEffect();
+  </script>
+
+
+  <!-- nav-crousal -->
+  <script>
+    let x = 0;
+    function move(v) {
+      x += v;
+      document.getElementById("nav").style.transform = `translateX(${x}px)`;
+    }
+  </script>
+
+  <!-- bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
